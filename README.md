@@ -1,11 +1,13 @@
 # Python FAQ Chatbot
 
-A simple FAQ chatbot that answers questions about **learning Python programming**.
+**PyMate** — a modern FAQ chatbot that answers questions about **learning Python programming**.
 Built with Python, Flask and scikit-learn (TF-IDF + cosine similarity).
 
 **Author:** Abdullah Bin Haseeb
 **Internship:** CodeAlpha AI Internship
 **Student ID:** CA/DF1/451342
+
+![PyMate FAQ Chatbot UI](docs/screenshot.png)
 
 ## What it does
 
@@ -16,8 +18,7 @@ Built with Python, Flask and scikit-learn (TF-IDF + cosine similarity).
 - When you type a question, the bot finds the most similar FAQ and returns
   its answer. If no FAQ is similar enough, it says so and suggests asking
   differently.
-- A clean chat UI (message bubbles, input box, send button, clickable
-  example questions) is served by Flask.
+- A modern dark glassmorphism chat UI (PyMate) with animated gradient orbs, typing indicator, suggestion chips and a live similarity score on every answer, served by Flask.
 
 ## How the matching works
 
